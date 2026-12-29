@@ -1,4 +1,4 @@
-<p><sub><a href="https://github.com/yooongZa">← 프로필</a> &nbsp; · &nbsp; <a href="../LINEAR.md">1단 보기</a> &nbsp; / &nbsp; 실험 01 &nbsp; · &nbsp; IMgest · 1~8차 &nbsp; · &nbsp; 2026.12</sub></p>
+<p><sub><a href="https://github.com/yooongZa">← 프로필</a> · <a href="../LINEAR.md">1단 보기</a> &nbsp; / &nbsp; 01 · IMgest 1~8차 · 2026.12</sub></p>
 
 <h1>장면 설명 점수와 촬영 일정 일치율의 변화</h1>
 
@@ -40,12 +40,12 @@
 <summary>인물·행동·장면 특징별 점수와 변화 건수</summary>
 
 <table>
-  <thead><tr><th scope="col" nowrap="nowrap">항목</th><th scope="col" nowrap="nowrap">1차</th><th scope="col" nowrap="nowrap">4차</th><th scope="col">상승 / 하락 / 동일</th></tr></thead>
+  <thead><tr><th scope="col" nowrap="nowrap">항목</th><th scope="col" nowrap="nowrap">1차</th><th scope="col" nowrap="nowrap">4차</th><th scope="col">상승·하락·동일</th></tr></thead>
   <tbody>
-    <tr><th scope="row" align="left" nowrap="nowrap">인물</th><td align="right" nowrap="nowrap">94.99</td><td align="right" nowrap="nowrap">96.42</td><td align="right" nowrap="nowrap">28 / 8 / 60</td></tr>
-    <tr><th scope="row" align="left" nowrap="nowrap">행동</th><td align="right" nowrap="nowrap">82.68</td><td align="right" nowrap="nowrap">84.81</td><td align="right" nowrap="nowrap">44 / 39 / 13</td></tr>
-    <tr><th scope="row" align="left" nowrap="nowrap">장면 특징</th><td align="right" nowrap="nowrap">79.44</td><td align="right" nowrap="nowrap">78.86</td><td align="right" nowrap="nowrap">40 / 43 / 10</td></tr>
-    <tr><th scope="row" align="left" nowrap="nowrap">전체</th><td align="right" nowrap="nowrap">85.77</td><td align="right" nowrap="nowrap">86.78</td><td align="right" nowrap="nowrap">112 / 90 / 83</td></tr>
+    <tr><th scope="row" align="left" nowrap="nowrap">인물</th><td align="right" nowrap="nowrap">94.99</td><td align="right" nowrap="nowrap">96.42</td><td align="right" nowrap="nowrap">28·8·60</td></tr>
+    <tr><th scope="row" align="left" nowrap="nowrap">행동</th><td align="right" nowrap="nowrap">82.68</td><td align="right" nowrap="nowrap">84.81</td><td align="right" nowrap="nowrap">44·39·13</td></tr>
+    <tr><th scope="row" align="left" nowrap="nowrap">특징</th><td align="right" nowrap="nowrap">79.44</td><td align="right" nowrap="nowrap">78.86</td><td align="right" nowrap="nowrap">40·43·10</td></tr>
+    <tr><th scope="row" align="left" nowrap="nowrap">전체</th><td align="right" nowrap="nowrap">85.77</td><td align="right" nowrap="nowrap">86.78</td><td align="right" nowrap="nowrap">112·90·83</td></tr>
   </tbody>
 </table>
 
@@ -97,11 +97,11 @@
 <p align="center"><sub>그림 3. &nbsp; 같은 초안을 재검토한 뒤 10점 만점으로 환산한 분류 점수</sub></p>
 
 <table>
-  <thead><tr><th scope="col" nowrap="nowrap">강도</th><th scope="col" nowrap="nowrap">일정</th><th scope="col" nowrap="nowrap">폴더명</th><th scope="col" nowrap="nowrap">장소명</th><th scope="col" nowrap="nowrap">누적 시간</th></tr></thead>
+  <thead><tr><th scope="col" nowrap="nowrap">강도</th><th scope="col" nowrap="nowrap">일정</th><th scope="col" nowrap="nowrap">폴더명</th><th scope="col" nowrap="nowrap">누적 시간</th></tr></thead>
   <tbody>
-    <tr><th scope="row" align="left" nowrap="nowrap">초안</th><td align="right" nowrap="nowrap">23</td><td align="right" nowrap="nowrap">16</td><td align="right" nowrap="nowrap">71</td><td align="right">—</td></tr>
-    <tr><th scope="row" align="left" nowrap="nowrap">중간</th><td align="right" nowrap="nowrap">24</td><td align="right" nowrap="nowrap">16</td><td align="right" nowrap="nowrap">71</td><td align="right" nowrap="nowrap">234.57초</td></tr>
-    <tr><th scope="row" align="left" nowrap="nowrap">높음</th><td align="right" nowrap="nowrap">27</td><td align="right" nowrap="nowrap">17</td><td align="right" nowrap="nowrap">71</td><td align="right" nowrap="nowrap">411.16초</td></tr>
+    <tr><th scope="row" align="left" nowrap="nowrap">초안</th><td align="right" nowrap="nowrap">23</td><td align="right" nowrap="nowrap">16</td><td align="right">—</td></tr>
+    <tr><th scope="row" align="left" nowrap="nowrap">중간</th><td align="right" nowrap="nowrap">24</td><td align="right" nowrap="nowrap">16</td><td align="right" nowrap="nowrap">234.57초</td></tr>
+    <tr><th scope="row" align="left" nowrap="nowrap">높음</th><td align="right" nowrap="nowrap">27</td><td align="right" nowrap="nowrap">17</td><td align="right" nowrap="nowrap">411.16초</td></tr>
   </tbody>
 </table>
 
@@ -112,8 +112,8 @@
   <li>차수별 대표 조건에서 처음 실행한 결과를 비교했으며, 평가 대상은 같은 일정 9개로 한정</li>
 </ul>
 
-<p><sub>데이터 (CSV) &nbsp; <a href="../figures/imgest-rounds.csv">1~8차 결과</a> &nbsp; · &nbsp; <a href="../figures/scene-roles.csv">설명 항목</a> &nbsp; · &nbsp; <a href="../figures/imgest-schedules.csv">일정·언어</a> &nbsp; · &nbsp; <a href="../figures/imgest-review.csv">재검토 점수</a> &nbsp; · &nbsp; <a href="../figures/imgest-review-cost.csv">호출 시간</a></sub></p>
+<p><sub>CSV &nbsp; <a href="../figures/imgest-rounds.csv">1~8차</a> · <a href="../figures/scene-roles.csv">항목별</a> · <a href="../figures/imgest-schedules.csv">일정별</a> · <a href="../figures/imgest-review.csv">재검토</a> · <a href="../figures/imgest-review-cost.csv">호출 시간</a></sub></p>
 
 <hr>
 
-<p align="center"><a href="frame-sampling.md">← 프레임 추출</a> &nbsp; · &nbsp; <a href="../README.md">목록</a> &nbsp; · &nbsp; <a href="imgest-metadata.md">촬영 정보와 분류 →</a></p>
+<p align="center"><sub><a href="frame-sampling.md">← 프레임 추출</a> &nbsp; · &nbsp; <a href="../README.md">목록</a> &nbsp; · &nbsp; <a href="imgest-metadata.md">촬영 정보와 분류 →</a></sub></p>

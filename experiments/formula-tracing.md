@@ -1,50 +1,50 @@
-<p><sub><a href="https://github.com/yooongZa">← 프로필</a> &nbsp; · &nbsp; <a href="../LINEAR.md">1단 보기</a> &nbsp; / &nbsp; 실험 04 &nbsp; · &nbsp; Tabledown · Codex 스킬 &nbsp; · &nbsp; 2026.12.28</sub></p>
+<p><sub><a href="https://github.com/yooongZa">← 프로필</a> · <a href="../LINEAR.md">1단 보기</a> &nbsp; / &nbsp; 04 · Tabledown · 2026.12.28</sub></p>
 
-<h1>셀 일괄 처리와 캐싱에 따른 엑셀 수식 추적 시간 변화</h1>
+<h1>일괄 처리와 캐싱에 따른 엑셀 수식 추적 시간</h1>
 
 <ul>
-  <li>참조한 셀을 추적해 엑셀의 계산 흐름을 XML로 출력하는 시간의 중앙값 <strong>826 → 705ms</strong></li>
+  <li>Tabledown의 Codex 스킬에서 엑셀 수식을 추적해 XML로 출력하기까지 걸린 시간의 중앙값 <strong>826 → 705ms</strong></li>
   <li>수식 10개 중 9개에서 추적 시간 단축. 가장 오래 걸린 수식은 <strong>약 1초 단축</strong></li>
-  <li>수식 10개 모두 기존 버전과 변경 버전의 XML이 바이트 단위까지 일치</li>
+  <li>수식 10개 모두 두 버전의 XML 출력이 바이트 단위까지 일치</li>
 </ul>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="../figures/excel-dark.svg"><img src="../figures/excel.svg" width="364" alt="전체 수식의 추적 시간 중앙값은 826ms에서 705ms로, XLSB는 864ms에서 715ms로, XLSX는 218ms에서 217ms로 줄었습니다."></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="../figures/formula-gains-dark.svg"><img src="../figures/formula-gains.svg" width="364" alt="10개 수식 중 9개에서 추적 시간이 줄었습니다. t10은 35.9% 줄었고 t09는 0.2% 늘었습니다."></picture></p>
 
-<p align="center"><sub>그림 1. &nbsp; 파일 형식별 추적 시간 중앙값과 개별 수식의 단축률. 음수는 시간 증가</sub></p>
+<p align="center"><sub>그림 1. &nbsp; 형식별 추적 시간과 수식별 단축률. 음수는 시간 증가</sub></p>
 
 <h2>파일 형식에 따른 시간 차이</h2>
 
 <table>
-  <thead><tr><th scope="col" nowrap="nowrap">수식</th><th scope="col" nowrap="nowrap">기존</th><th scope="col" nowrap="nowrap">변경 후</th><th scope="col" nowrap="nowrap">단축률</th></tr></thead>
+  <thead><tr><th scope="col" nowrap="nowrap">형식</th><th scope="col">기존(ms)</th><th scope="col">변경(ms)</th><th scope="col" nowrap="nowrap">단축률</th></tr></thead>
   <tbody>
-    <tr><th scope="row" align="left">전체 10개</th><td align="right">826.0 ms</td><td align="right">705.4 ms</td><td align="right" nowrap="nowrap">14.6%</td></tr>
-    <tr><th scope="row" align="left">XLSB 8개</th><td align="right">864.0 ms</td><td align="right">715.3 ms</td><td align="right" nowrap="nowrap">17.2%</td></tr>
-    <tr><th scope="row" align="left">XLSX 2개</th><td align="right">217.5 ms</td><td align="right">216.6 ms</td><td align="right" nowrap="nowrap">0.4%</td></tr>
+    <tr><th scope="row" align="left" nowrap="nowrap">전체</th><td align="right" nowrap="nowrap">826.0</td><td align="right" nowrap="nowrap">705.4</td><td align="right" nowrap="nowrap">14.6%</td></tr>
+    <tr><th scope="row" align="left" nowrap="nowrap">XLSB</th><td align="right" nowrap="nowrap">864.0</td><td align="right" nowrap="nowrap">715.3</td><td align="right" nowrap="nowrap">17.2%</td></tr>
+    <tr><th scope="row" align="left" nowrap="nowrap">XLSX</th><td align="right" nowrap="nowrap">217.5</td><td align="right" nowrap="nowrap">216.6</td><td align="right" nowrap="nowrap">0.4%</td></tr>
   </tbody>
 </table>
 
 <ul>
   <li>XLSB &nbsp; 8개 모두 단축. 가장 오래 걸리던 t10은 2,772.8 → 1,776.5ms로 35.9% 단축</li>
-  <li>XLSX &nbsp; t08은 약 2.3ms 단축, t09는 약 0.4ms 증가. 두 수식 모두 기존과 변경 후의 측정 범위가 겹침</li>
+  <li>XLSX &nbsp; 두 수식 중 t08은 약 2.3ms 단축, t09는 약 0.4ms 증가. 두 수식 모두 기존과 변경 후의 측정 범위가 겹침</li>
 </ul>
 
 <details>
 <summary>수식 10개의 추적 시간 중앙값과 단축률</summary>
 
 <table>
-  <thead><tr><th scope="col" nowrap="nowrap">수식</th><th scope="col" nowrap="nowrap">형식</th><th scope="col">기존(ms)</th><th scope="col">변경(ms)</th><th scope="col" nowrap="nowrap">단축률</th></tr></thead>
+  <thead><tr><th scope="col" nowrap="nowrap">수식</th><th scope="col">기존(ms)</th><th scope="col">변경(ms)</th><th scope="col" nowrap="nowrap">단축률</th></tr></thead>
   <tbody>
-    <tr><th scope="row" align="left" nowrap="nowrap">t01</th><td>XLSB</td><td align="right" nowrap="nowrap">786.23</td><td align="right" nowrap="nowrap">677.83</td><td align="right" nowrap="nowrap">13.8%</td></tr>
-    <tr><th scope="row" align="left" nowrap="nowrap">t02</th><td>XLSB</td><td align="right" nowrap="nowrap">815.53</td><td align="right" nowrap="nowrap">704.21</td><td align="right" nowrap="nowrap">13.6%</td></tr>
-    <tr><th scope="row" align="left" nowrap="nowrap">t03</th><td>XLSB</td><td align="right" nowrap="nowrap">836.39</td><td align="right" nowrap="nowrap">706.65</td><td align="right" nowrap="nowrap">15.5%</td></tr>
-    <tr><th scope="row" align="left" nowrap="nowrap">t04</th><td>XLSB</td><td align="right" nowrap="nowrap">1,139.23</td><td align="right" nowrap="nowrap">868.86</td><td align="right" nowrap="nowrap">23.7%</td></tr>
-    <tr><th scope="row" align="left" nowrap="nowrap">t05</th><td>XLSB</td><td align="right" nowrap="nowrap">891.55</td><td align="right" nowrap="nowrap">724.02</td><td align="right" nowrap="nowrap">18.8%</td></tr>
-    <tr><th scope="row" align="left" nowrap="nowrap">t06</th><td>XLSB</td><td align="right" nowrap="nowrap">910.65</td><td align="right" nowrap="nowrap">738.57</td><td align="right" nowrap="nowrap">18.9%</td></tr>
-    <tr><th scope="row" align="left" nowrap="nowrap">t07</th><td>XLSB</td><td align="right" nowrap="nowrap">795.58</td><td align="right" nowrap="nowrap">673.01</td><td align="right" nowrap="nowrap">15.4%</td></tr>
-    <tr><th scope="row" align="left" nowrap="nowrap">t08</th><td>XLSX</td><td align="right" nowrap="nowrap">217.58</td><td align="right" nowrap="nowrap">215.25</td><td align="right" nowrap="nowrap">1.1%</td></tr>
-    <tr><th scope="row" align="left" nowrap="nowrap">t09</th><td>XLSX</td><td align="right" nowrap="nowrap">217.47</td><td align="right" nowrap="nowrap">217.86</td><td align="right">−0.2%</td></tr>
-    <tr><th scope="row" align="left" nowrap="nowrap">t10</th><td>XLSB</td><td align="right" nowrap="nowrap">2,772.83</td><td align="right" nowrap="nowrap">1,776.47</td><td align="right" nowrap="nowrap">35.9%</td></tr>
+    <tr><th scope="row" align="left" nowrap="nowrap">t01</th><td align="right" nowrap="nowrap">786.23</td><td align="right" nowrap="nowrap">677.83</td><td align="right" nowrap="nowrap">13.8%</td></tr>
+    <tr><th scope="row" align="left" nowrap="nowrap">t02</th><td align="right" nowrap="nowrap">815.53</td><td align="right" nowrap="nowrap">704.21</td><td align="right" nowrap="nowrap">13.6%</td></tr>
+    <tr><th scope="row" align="left" nowrap="nowrap">t03</th><td align="right" nowrap="nowrap">836.39</td><td align="right" nowrap="nowrap">706.65</td><td align="right" nowrap="nowrap">15.5%</td></tr>
+    <tr><th scope="row" align="left" nowrap="nowrap">t04</th><td align="right" nowrap="nowrap">1,139.23</td><td align="right" nowrap="nowrap">868.86</td><td align="right" nowrap="nowrap">23.7%</td></tr>
+    <tr><th scope="row" align="left" nowrap="nowrap">t05</th><td align="right" nowrap="nowrap">891.55</td><td align="right" nowrap="nowrap">724.02</td><td align="right" nowrap="nowrap">18.8%</td></tr>
+    <tr><th scope="row" align="left" nowrap="nowrap">t06</th><td align="right" nowrap="nowrap">910.65</td><td align="right" nowrap="nowrap">738.57</td><td align="right" nowrap="nowrap">18.9%</td></tr>
+    <tr><th scope="row" align="left" nowrap="nowrap">t07</th><td align="right" nowrap="nowrap">795.58</td><td align="right" nowrap="nowrap">673.01</td><td align="right" nowrap="nowrap">15.4%</td></tr>
+    <tr><th scope="row" align="left" nowrap="nowrap">t08</th><td align="right" nowrap="nowrap">217.58</td><td align="right" nowrap="nowrap">215.25</td><td align="right" nowrap="nowrap">1.1%</td></tr>
+    <tr><th scope="row" align="left" nowrap="nowrap">t09</th><td align="right" nowrap="nowrap">217.47</td><td align="right" nowrap="nowrap">217.86</td><td align="right">−0.2%</td></tr>
+    <tr><th scope="row" align="left" nowrap="nowrap">t10</th><td align="right" nowrap="nowrap">2,772.83</td><td align="right" nowrap="nowrap">1,776.47</td><td align="right" nowrap="nowrap">35.9%</td></tr>
   </tbody>
 </table>
 
@@ -55,7 +55,7 @@
 
 </details>
 
-<h2>XLSB 처리에서 줄인 반복 작업</h2>
+<h2>셀 일괄 처리와 캐싱 방식</h2>
 
 <ul>
   <li>시트마다 셀을 모아 1,024개 또는 131,072자에 도달하면 한 번에 전달</li>
@@ -85,8 +85,8 @@
 
 </details>
 
-<p><sub>데이터 (CSV) &nbsp; <a href="../figures/formula-tracing.csv">형식별 요약</a> &nbsp; · &nbsp; <a href="../figures/formula-cases.csv">수식별 중앙값</a> &nbsp; · &nbsp; <a href="../figures/formula-runs.csv">60회 측정값</a></sub></p>
+<p><sub>CSV &nbsp; <a href="../figures/formula-tracing.csv">형식별 요약</a> · <a href="../figures/formula-cases.csv">수식별 중앙값</a> · <a href="../figures/formula-runs.csv">60회 측정값</a></sub></p>
 
 <hr>
 
-<p align="center"><a href="qwen-pruning.md">← Qwen3 프루닝</a> &nbsp; · &nbsp; <a href="../README.md">목록</a> &nbsp; · &nbsp; <a href="frame-sampling.md">프레임 추출 →</a></p>
+<p align="center"><sub><a href="qwen-pruning.md">← Qwen3 프루닝</a> &nbsp; · &nbsp; <a href="../README.md">목록</a> &nbsp; · &nbsp; <a href="frame-sampling.md">프레임 추출 →</a></sub></p>

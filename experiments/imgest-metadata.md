@@ -1,6 +1,6 @@
-<p><sub><a href="https://github.com/yooongZa">← 프로필</a> &nbsp; · &nbsp; <a href="../LINEAR.md">1단 보기</a> &nbsp; / &nbsp; 실험 02 &nbsp; · &nbsp; IMgest &nbsp; · &nbsp; 2026.12.26</sub></p>
+<p><sub><a href="https://github.com/yooongZa">← 프로필</a> · <a href="../LINEAR.md">1단 보기</a> &nbsp; / &nbsp; 02 · IMgest · 2026.12.26</sub></p>
 
-<h1>촬영 정보와 주변 영상에 따른 지역명·폴더 일치율 변화</h1>
+<h1>촬영 정보와 주변 영상에 따른 분류 정확도 변화</h1>
 
 <ul>
   <li>폴더명이나 태그에 기준 지역명이 들어간 비율 <strong>26.9% → 72.1%</strong></li>
@@ -13,7 +13,7 @@
 
 <p align="center"><sub>그림 1. &nbsp; 두 조건의 일치율과 같은 영상에서 판정이 바뀐 건수</sub></p>
 
-<h2>같은 영상 500편에 제공한 정보</h2>
+<h2>영상 500편의 비교 조건</h2>
 
 <ul>
   <li>Wikimedia Commons 공개 영상 500편을 하루 5편씩 묶어 가상 촬영 일정 100일 구성</li>
@@ -22,10 +22,10 @@
 </ul>
 
 <table>
-  <thead><tr><th scope="col" nowrap="nowrap">항목</th><th scope="col" nowrap="nowrap">기본</th><th scope="col" nowrap="nowrap">정보 추가</th><th scope="col" nowrap="nowrap">변화</th></tr></thead>
+  <thead><tr><th scope="col" nowrap="nowrap">평가 대상</th><th scope="col" nowrap="nowrap">기본</th><th scope="col" nowrap="nowrap">추가</th><th scope="col" nowrap="nowrap">변화</th></tr></thead>
   <tbody>
-    <tr><th scope="row" align="left" nowrap="nowrap">지역명</th><td align="right" nowrap="nowrap">104/387</td><td align="right" nowrap="nowrap">279/387</td><td align="right">+45.2%p</td></tr>
-    <tr><th scope="row" align="left" nowrap="nowrap">폴더 구성</th><td align="right" nowrap="nowrap">374/500</td><td align="right" nowrap="nowrap">362/500</td><td align="right">−2.4%p</td></tr>
+    <tr><th scope="row" align="left">지역명 387편</th><td align="right" nowrap="nowrap">104</td><td align="right" nowrap="nowrap">279</td><td align="right">+45.2%p</td></tr>
+    <tr><th scope="row" align="left">폴더 500편</th><td align="right" nowrap="nowrap">374</td><td align="right" nowrap="nowrap">362</td><td align="right">−2.4%p</td></tr>
   </tbody>
 </table>
 
@@ -47,18 +47,18 @@
 <summary>지역명 판정에 따른 폴더 분류 변화 500편</summary>
 
 <table>
-  <thead><tr><th scope="col" nowrap="nowrap">지역명</th><th scope="col" nowrap="nowrap">유지</th><th scope="col" nowrap="nowrap">개선</th><th scope="col" nowrap="nowrap">악화</th><th scope="col" nowrap="nowrap">계속 오답</th></tr></thead>
+  <thead><tr><th scope="col" nowrap="nowrap">지역명</th><th scope="col" nowrap="nowrap">유지</th><th scope="col" nowrap="nowrap">개선</th><th scope="col" nowrap="nowrap">악화</th><th scope="col" nowrap="nowrap">오답</th></tr></thead>
   <tbody>
-    <tr><th scope="row" align="left" nowrap="nowrap">일치 유지</th><td align="right" nowrap="nowrap">75</td><td align="right" nowrap="nowrap">5</td><td align="right" nowrap="nowrap">9</td><td align="right" nowrap="nowrap">15</td></tr>
-    <tr><th scope="row" align="left" nowrap="nowrap">새로 일치</th><td align="right" nowrap="nowrap">126</td><td align="right" nowrap="nowrap">16</td><td align="right" nowrap="nowrap">13</td><td align="right" nowrap="nowrap">20</td></tr>
-    <tr><th scope="row" align="left" nowrap="nowrap">계속 오답</th><td align="right" nowrap="nowrap">57</td><td align="right" nowrap="nowrap">9</td><td align="right" nowrap="nowrap">14</td><td align="right" nowrap="nowrap">28</td></tr>
-    <tr><th scope="row" align="left" nowrap="nowrap">평가 제외</th><td align="right" nowrap="nowrap">66</td><td align="right" nowrap="nowrap">8</td><td align="right" nowrap="nowrap">14</td><td align="right" nowrap="nowrap">25</td></tr>
+    <tr><th scope="row" align="left" nowrap="nowrap">유지</th><td align="right" nowrap="nowrap">75</td><td align="right" nowrap="nowrap">5</td><td align="right" nowrap="nowrap">9</td><td align="right" nowrap="nowrap">15</td></tr>
+    <tr><th scope="row" align="left" nowrap="nowrap">개선</th><td align="right" nowrap="nowrap">126</td><td align="right" nowrap="nowrap">16</td><td align="right" nowrap="nowrap">13</td><td align="right" nowrap="nowrap">20</td></tr>
+    <tr><th scope="row" align="left" nowrap="nowrap">오답</th><td align="right" nowrap="nowrap">57</td><td align="right" nowrap="nowrap">9</td><td align="right" nowrap="nowrap">14</td><td align="right" nowrap="nowrap">28</td></tr>
+    <tr><th scope="row" align="left" nowrap="nowrap">제외</th><td align="right" nowrap="nowrap">66</td><td align="right" nowrap="nowrap">8</td><td align="right" nowrap="nowrap">14</td><td align="right" nowrap="nowrap">25</td></tr>
     <tr><th scope="row" align="left" nowrap="nowrap">전체</th><td align="right" nowrap="nowrap">324</td><td align="right" nowrap="nowrap">38</td><td align="right" nowrap="nowrap">50</td><td align="right" nowrap="nowrap">88</td></tr>
   </tbody>
 </table>
 
 <ul>
-  <li>행은 지역명, 열은 폴더 구성의 판정 변화. 유지는 두 조건 모두 맞힌 영상 수</li>
+  <li>행은 지역명, 열은 폴더 구성의 판정 변화. 유지는 두 조건 모두 맞힌 영상, 오답은 두 조건 모두 틀린 영상</li>
   <li>기존에 지역명을 맞힌 104편은 모두 일치 유지. 두 조건 모두 지역명을 놓친 영상은 108편</li>
 </ul>
 
@@ -72,8 +72,8 @@
   <li>촬영 정보와 주변 영상을 동시에 추가했으므로 GPS 정보만의 효과는 분리하기 어려움</li>
 </ul>
 
-<p><sub>데이터 (CSV) &nbsp; <a href="../figures/imgest-metadata.csv">항목별 일치율</a> &nbsp; · &nbsp; <a href="../figures/imgest-cross-tab.csv">지역명과 폴더 구성 교차표</a></sub></p>
+<p><sub>CSV &nbsp; <a href="../figures/imgest-metadata.csv">항목별 일치율</a> · <a href="../figures/imgest-cross-tab.csv">지역명과 폴더 구성 교차표</a></sub></p>
 
 <hr>
 
-<p align="center"><a href="imgest-rounds.md">← IMgest 8차 실험</a> &nbsp; · &nbsp; <a href="../README.md">목록</a> &nbsp; · &nbsp; <a href="qwen-pruning.md">Qwen3 프루닝 →</a></p>
+<p align="center"><sub><a href="imgest-rounds.md">← IMgest 8차 실험</a> &nbsp; · &nbsp; <a href="../README.md">목록</a> &nbsp; · &nbsp; <a href="qwen-pruning.md">Qwen3 프루닝 →</a></sub></p>

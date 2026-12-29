@@ -1,6 +1,6 @@
-<p><sub><a href="https://github.com/yooongZa">← 프로필</a> &nbsp; · &nbsp; <a href="../LINEAR.md">1단 보기</a> &nbsp; / &nbsp; 실험 03 &nbsp; · &nbsp; Qwen3-32B &nbsp; · &nbsp; 2026.11.18</sub></p>
+<p><sub><a href="https://github.com/yooongZa">← 프로필</a> · <a href="../LINEAR.md">1단 보기</a> &nbsp; / &nbsp; 03 · Qwen3-32B · 2026.11.18</sub></p>
 
-<h1>Qwen3-32B의 층 선택 방식에 따른 연속 제거 구간 변화</h1>
+<h1>Qwen3-32B의 층 선택과 연속 제거 구간</h1>
 
 <ul>
   <li>64개 층을 32개로 줄이고 내부 차원을 5,120에서 3,072로 축소해 매개변수 <strong>32.76B → 6.97B</strong></li>
@@ -69,8 +69,8 @@
   <li>답변 품질과 추론 속도는 측정하지 않아 두 방식의 성능 우열은 미정</li>
 </ul>
 
-<p><sub>데이터 (CSV) &nbsp; <a href="../figures/qwen-pruning.csv">모델별 구조</a> &nbsp; · &nbsp; <a href="../figures/qwen-importance.csv">64개 층의 중요도와 선택 결과</a></sub></p>
+<p><sub>CSV &nbsp; <a href="../figures/qwen-pruning.csv">모델별 구조</a> · <a href="../figures/qwen-importance.csv">64개 층의 중요도와 선택 결과</a></sub></p>
 
 <hr>
 
-<p align="center"><a href="imgest-metadata.md">← 촬영 정보와 분류</a> &nbsp; · &nbsp; <a href="../README.md">목록</a> &nbsp; · &nbsp; <a href="formula-tracing.md">엑셀 수식 추적 →</a></p>
+<p align="center"><sub><a href="imgest-metadata.md">← 촬영 정보와 분류</a> &nbsp; · &nbsp; <a href="../README.md">목록</a> &nbsp; · &nbsp; <a href="formula-tracing.md">엑셀 수식 추적 →</a></sub></p>
