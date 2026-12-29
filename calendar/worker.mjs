@@ -98,7 +98,7 @@ function render(data, compact, night) {
     '<rect x="' + n(x) + '" y="' + n(y) + '" width="' + n(s) + '" height="' + n(s) + '" rx="' + n(s*.19) + '" fill="' + colors[i] + '"/>';
   let svg = '<svg xmlns="http://www.w3.org/2000/svg" width="'+width+'" height="'+height+'" viewBox="0 0 '+width+' '+height+'" role="img" aria-labelledby="title"><style>text{font-family:-apple-system,BlinkMacSystemFont,Arial,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}</style>';
   if (!data) {
-    return svg + '<title>GitHub 공개 기여 기록 열기</title>' + text(width/2,height/2,"GitHub 기여 기록 보기 ↗",15,ink,"middle") + '</svg>';
+    return svg + '<title id="title">GitHub 공개 기여 기록 열기</title>' + text(width/2,height/2,"GitHub 기여 기록 보기 ↗",15,ink,"middle") + '</svg>';
   }
   const year = Number(data.date.slice(0,4));
   const start = Date.UTC(year,0,1);
@@ -136,8 +136,12 @@ export default {
     if (!["HEAD","GET"].includes(request.method)) return new Response(null,{status:405,headers:{Allow:"GET, HEAD"}});
     if (pathname === "/year") {
       const year = koreanDate(Date.now()).slice(0,4);
+      // GitHub inserts the graph asynchronously, after ordinary fragment navigation.
+      // A text fragment also finds its heading when the graph arrives later.
+      const anchor = "#js-contribution-activity-description:~:text=contributions%20in%20"+year+
+        "&text=contribution%20in%20"+year;
       return new Response(null,{status:302,headers:{
-        Location:"https://github.com/"+user+"?tab=overview&from="+year+"-01-01&to="+year+"-12-31#js-contribution-activity-description",
+        Location:"https://github.com/"+user+"?tab=overview&from="+year+"-01-01&to="+year+"-12-31"+anchor,
         "Cache-Control":"no-store"
       }});
     }
