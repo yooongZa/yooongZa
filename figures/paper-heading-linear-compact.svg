@@ -1,18 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="336" height="205" viewBox="0 0 336 205" role="img" aria-labelledby="study author">
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="144" viewBox="0 0 336 144" role="img" aria-labelledby="study career">
   <title id="study">만 42세 비전공자 노용욱의 LLM 엔지니어 직무 전환 가능성에 관한 실증 연구</title>
-  <desc id="author">노용욱 · LLM 엔지니어(진) — (구) 광고 기획자 · (구) 브랜드 마케팅팀 팀장 · (구)Product Manager</desc>
+  <desc id="career">(구) 광고 기획자 · (구) 브랜드 마케팅팀 팀장 · (구)Product Manager</desc>
   <style>
     text { font-family: "Times New Roman", Times, "AppleMyungjo", "Batang", "Noto Serif CJK KR", "NanumMyeongjo", serif; text-anchor: middle; fill: #18202c }
-    .title { font-weight: 700; letter-spacing: -.4px }
-    .author { letter-spacing: 0px }
+    .title { font-weight: 700; letter-spacing: -.42px }
     .career { fill: #475260; letter-spacing: -.08px }
     .switch { font-family: -apple-system, "Apple SD Gothic Neo", sans-serif; fill: #0969da; font-weight: 500 }
   </style>
-  <text x="168" y="28" font-size="21.5" class="title">만 42세 비전공자 노용욱의</text>
-  <text x="168" y="56" font-size="21.5" class="title">LLM 엔지니어 직무 전환</text>
-  <text x="168" y="84" font-size="21.5" class="title">가능성에 관한 실증 연구</text>
-  <text x="168" y="116" font-size="16.2" class="author">노용욱 · LLM 엔지니어(진)</text>
-  <text x="168" y="142" font-size="13.8" class="career">(구) 광고 기획자 · (구) 브랜드 마케팅팀 팀장</text>
-  <text x="168" y="161" font-size="13.8" class="career">(구)Product Manager</text>
-  <text x="168" y="192" font-size="12.8" class="switch">3단 보기 →</text>
+  <text x="168" y="25" font-size="16.3" class="title">만 42세 비전공자 노용욱의</text>
+  <text x="168" y="51" font-size="16.3" class="title" textLength="323" lengthAdjust="spacingAndGlyphs">LLM 엔지니어 직무 전환 가능성에 관한 실증 연구</text>
+  <text x="168" y="80" font-size="13.05" class="career">(구) 광고 기획자 · (구) 브랜드 마케팅팀 팀장</text>
+  <text x="168" y="99" font-size="13.05" class="career">(구)Product Manager</text>
+  <text x="168" y="130" font-size="12.8" class="switch">3단 보기 →</text>
 </svg>
