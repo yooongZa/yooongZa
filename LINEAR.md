@@ -1,19 +1,14 @@
-<p><a href="https://github.com/yooongZa?tab=overview&amp;from=2026-01-01&amp;to=2026-12-31#js-contribution-activity-description"><strong>3,984 contributions in 2026</strong><br><picture><source media="(max-width: 570px) and (prefers-color-scheme: dark)" srcset="figures/contributions-2026-compact-dark.svg"><source media="(max-width: 570px)" srcset="figures/contributions-2026-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="figures/contributions-2026-dark.svg"><img src="figures/contributions-2026.svg" width="100%" alt="2026년 12월 29일 기준 GitHub 기여 3,984건. 2026년 활동 기록 열기"></picture></a></p>
+<p><a href="https://yooongza-calendar.sukmack.workers.dev/year" title="GitHub 기여 기록 열기"><picture><source media="(max-width: 570px) and (prefers-color-scheme: dark)" srcset="https://yooongza-calendar.sukmack.workers.dev/calendar-compact-dark.svg"><source media="(max-width: 570px)" srcset="https://yooongza-calendar.sukmack.workers.dev/calendar-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="https://yooongza-calendar.sukmack.workers.dev/calendar-dark.svg"><img src="https://yooongza-calendar.sukmack.workers.dev/calendar.svg" width="100%" alt="yooongZa의 올해 GitHub 기여 횟수와 날짜별 활동 · GitHub 원본 열기"></picture></a></p>
 
-<p align="right"><sub><a href="README.md">3단 보기</a></sub></p>
+<p align="center"><a href="README.md" title="3단 보기"><picture><source media="(max-width: 570px) and (prefers-color-scheme: dark)" srcset="figures/profile-heading-linear-compact-dark.svg"><source media="(max-width: 570px)" srcset="figures/profile-heading-linear-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="figures/profile-heading-dark.svg"><img src="figures/profile-heading.svg" width="100%" alt="LLM 엔지니어(진) 노용욱의 AI 역량 포트폴리오 — 前 광고 기획자 · 브랜드 마케터 · Product Manager"></picture></a></p>
 
-<h1 align="center">LLM 엔지니어(진) 노용욱의 AI 역량 포트폴리오</h1>
-
-<p align="center">前 광고 기획자 · 브랜드 마케터 · Product Manager</p>
-
-
-<h2>1. 학습 &nbsp; <sub>LEARNING</sub></h2>
+<h2>1. 학습 · LEARNING</h2>
 
 <p><sub>yongZa의 AI 자습 노트 &nbsp; <a href="https://github.com/yooongZa/ai-study-notes">[1]</a></sub><br><strong><a href="https://yooongza.github.io/ai-study-notes/">단원별 목차</a></strong></p>
 
 <ul><li><strong><a href="https://yooongza.github.io/ai-study-notes/02-머신러닝과-딥러닝-기초/">02 머신러닝과 딥러닝 기초</a></strong><br><sub><a href="https://yooongza.github.io/ai-study-notes/02-머신러닝과-딥러닝-기초/02-모델-평가와-회귀">02. 모델 평가와 회귀</a><br><a href="https://yooongza.github.io/ai-study-notes/02-머신러닝과-딥러닝-기초/04-딥러닝-레이어와-cnn">04. 딥러닝 레이어와 CNN</a></sub></li><li><strong><a href="https://yooongza.github.io/ai-study-notes/03-자연어처리-기초/">03 자연어처리 기초</a></strong><br><sub><a href="https://yooongza.github.io/ai-study-notes/03-자연어처리-기초/05-transformer의-구조와-마스크">05. Transformer의 구조와 마스크</a><br><a href="https://yooongza.github.io/ai-study-notes/03-자연어처리-기초/06-gpt와-다음-토큰-예측">06. GPT와 다음 토큰 예측</a></sub></li><li><strong><a href="https://yooongza.github.io/ai-study-notes/04-llm-기초/">04 LLM 기초</a></strong><br><sub><a href="https://yooongza.github.io/ai-study-notes/04-llm-기초/01-사전학습과-bert">01. 사전학습과 BERT (Pretrain)</a><br><a href="https://yooongza.github.io/ai-study-notes/04-llm-기초/02-hugging-face와-미세조정">02. Hugging Face와 미세조정 (Fine Tuning)</a></sub></li><li><strong><a href="https://yooongza.github.io/ai-study-notes/05-llm-활용/">05 LLM 활용</a></strong><br><sub><a href="https://yooongza.github.io/ai-study-notes/05-llm-활용/05-agent와-langgraph">05. Agent와 LangGraph</a><br><a href="https://yooongza.github.io/ai-study-notes/05-llm-활용/08-멀티모달-rag">08. 멀티모달 RAG</a></sub></li><li><strong><a href="https://yooongza.github.io/ai-study-notes/06-데이터-엔지니어링/">06 데이터 엔지니어링</a></strong><br><sub><a href="https://yooongza.github.io/ai-study-notes/06-데이터-엔지니어링/01-d41-문서-수집과-정제">D41. 문서 수집과 정제</a><br><a href="https://yooongza.github.io/ai-study-notes/06-데이터-엔지니어링/03-d43-벡터-검색과-검색-데이터-관리">D43. 벡터 검색과 검색 데이터 관리</a></sub></li><li><strong><a href="https://yooongza.github.io/ai-study-notes/07-llm-서빙-기초/">07 LLM 서빙 기초</a></strong><br><sub><a href="https://yooongza.github.io/ai-study-notes/07-llm-서빙-기초/02-d47-fastapi와-추론-api">D47. FastAPI로 모델 추론 API 만들기</a><br><a href="https://yooongza.github.io/ai-study-notes/07-llm-서빙-기초/07-d52-학습노트-rag-챗봇">D52. 학습노트를 검색해 답하는 RAG 챗봇</a></sub></li><li><strong><a href="https://yooongza.github.io/ai-study-notes/08-llm-서빙-심화/">08 LLM 서빙 심화</a></strong><br><sub><a href="https://yooongza.github.io/ai-study-notes/08-llm-서빙-심화/03-d55-프루닝과-지식-증류">D55. 프루닝과 지식 증류</a><br><a href="https://yooongza.github.io/ai-study-notes/08-llm-서빙-심화/05-d57-vllm과-연속-배칭">D57. vLLM과 연속 배칭</a></sub></li><li><strong><a href="https://yooongza.github.io/ai-study-notes/09_프로덕션_llmops/">09 프로덕션 LLMOps</a></strong><br><sub><a href="https://yooongza.github.io/ai-study-notes/09_프로덕션_llmops/03-d69-llm-품질-평가와-데이터-드리프트">D69. LLM 품질 평가와 데이터 드리프트</a><br><a href="https://yooongza.github.io/ai-study-notes/09_프로덕션_llmops/04-d70-모니터링과-a-b-테스트">D70. 모니터링과 A/B 테스트</a></sub></li><li><strong><a href="https://yooongza.github.io/ai-study-notes/10_엔터프라이즈_보안_인프라/">10 엔터프라이즈 보안·인프라</a></strong><br><sub><a href="https://yooongza.github.io/ai-study-notes/10_엔터프라이즈_보안_인프라/01-d72-프롬프트-인젝션과-mcp-보안">D72. 프롬프트 인젝션과 MCP 보안</a><br><a href="https://yooongza.github.io/ai-study-notes/10_엔터프라이즈_보안_인프라/07-d78-분산-학습과-ddp-fsdp2">D78. 분산 학습과 DDP·FSDP2</a></sub></li></ul>
 
-<h2>2. 개인 프로젝트 &nbsp; <sub>EXPERIMENTS</sub></h2>
+<h2>2. 개인 프로젝트 · EXPERIMENTS</h2>
 
 <p><sub><em>Fig. 1</em> &nbsp; IMgest · Rounds 1–8</sub><br><strong><a href="experiments/imgest-rounds.md">Improving Accuracy in AI Video Analysis and Classification</a></strong><br><a href="experiments/imgest-rounds.md"><picture><source media="(prefers-color-scheme: dark)" srcset="figures/mini-rounds-dark.svg"><img src="figures/mini-rounds.svg" width="245" alt="장면 설명 점수는 100점 만점에 1차 85.77점, 2차 86.09점, 3차와 4차 86.78점입니다. 36건 중 5차와 6차는 각 24건(66.7%), 7차는 23건(63.9%), 8차는 27건(75.0%)의 파일 구성이 기준 일정과 일치했습니다."></picture></a></p>
 
@@ -25,7 +20,7 @@
 
 <p><sub><em>Fig. 5</em> &nbsp; IMgest · Video</sub><br><strong><a href="experiments/frame-sampling.md">Exact vs. Keyframe Sampling</a></strong><br><a href="experiments/frame-sampling.md"><picture><source media="(prefers-color-scheme: dark)" srcset="figures/mini-frames-dark.svg"><img src="figures/mini-frames.svg" width="245" alt="이미지 105장 준비 시간은 목표 시점에서 12.31초, 인접 키프레임에서 5.17초로 58.0% 줄었습니다."></picture></a></p>
 
-<h2>3. 런칭 프로젝트 &nbsp; <sub>PRODUCTS</sub></h2>
+<h2>3. 런칭 프로젝트 · PRODUCTS</h2>
 
 <div><sub><strong>AI</strong> · Mac · Windows &nbsp; <a href="https://github.com/yooongZa/imgest-releases/releases">[2]</a></sub><br><strong><a href="https://actioncam.dev/ko/">IMgest</a></strong><br>사진·동영상 AI 분석을 통한 태그 생성 및 폴더 정리 프로그램<ul><li>SD 카드 자동 백업 및 해시 검증을 통한 데이터 보존</li></ul></div>
 
@@ -41,3 +36,5 @@
 <hr>
 
 <p><strong>참고 자료</strong> &nbsp; [1] <a href="https://github.com/yooongZa/ai-study-notes">자습 노트 원문</a> &nbsp; [2] <a href="https://github.com/yooongZa/imgest-releases/releases">IMgest 릴리스</a> &nbsp; [3] <a href="https://github.com/yooongZa/tabledown#codex-excel">AI 스킬 설치</a> &nbsp; [4] <a href="https://lazinessisthemotherof.dev/ko/">LIMOD 제품 목록</a></p>
+
+<p align="right"><sub><a href="README.md">3단 보기</a></sub></p>
