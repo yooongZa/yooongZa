@@ -1,0 +1,9 @@
+﻿차수,대표 조건,지표,측정값,단위,평가 항목 수,완전 일치 건수
+1,장면 설명 지침 수정,Scene Score,85.77,points / 100,285,
+2,기본 프레임 324장,Scene Score,86.09,points / 100,285,
+3,"긴 변 1,024px",Scene Score,86.78,points / 100,285,
+4,입력 한도 축소,Scene Score,86.78,points / 100,285,
+5,분류 지침 수정,Event Exact Match,66.6667,%,36,24
+6,추론 강도 상향,Event Exact Match,66.6667,%,36,24
+7,앞뒤 파일 정보 제외,Event Exact Match,63.8889,%,36,23
+8,추가 장면으로 재검토,Event Exact Match,75.0000,%,36,27
