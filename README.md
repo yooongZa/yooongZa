@@ -1,13 +1,13 @@
 <p><a href="https://yooongza-calendar.sukmack.workers.dev/year" title="GitHub 기여 기록 열기"><picture><source media="(max-width: 570px) and (prefers-color-scheme: dark)" srcset="https://yooongza-calendar.sukmack.workers.dev/calendar-compact-dark.svg"><source media="(max-width: 570px)" srcset="https://yooongza-calendar.sukmack.workers.dev/calendar-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="https://yooongza-calendar.sukmack.workers.dev/calendar-dark.svg"><img src="https://yooongza-calendar.sukmack.workers.dev/calendar.svg" width="100%" alt="yooongZa의 올해 GitHub 기여 횟수와 날짜별 활동 · GitHub 원본 열기"></picture></a></p>
 
-<p align="center"><a href="LINEAR.md" title="모바일용 1단 보기"><picture><source media="(max-width: 570px) and (prefers-color-scheme: dark)" srcset="figures/paper-heading-compact-dark.svg"><source media="(max-width: 570px)" srcset="figures/paper-heading-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="figures/paper-heading-dark.svg"><img src="figures/paper-heading.svg" width="100%" alt="만 42세 비전공자 노용욱의 LLM 엔지니어 직무 전환 가능성에 관한 실증 연구 — (구) 광고 기획자 · (구) 브랜드 마케팅팀 팀장 · (구)Product Manager"></picture></a></p>
+<p align="center"><a href="LINEAR.md" title="모바일용 1단 보기"><picture><source media="(max-width: 570px) and (prefers-color-scheme: dark)" srcset="figures/paper-heading-compact-dark.svg"><source media="(max-width: 570px)" srcset="figures/paper-heading-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="figures/paper-heading-dark.svg"><img src="figures/paper-heading.svg" width="100%" alt="비전공자 노용욱의 AI 개발자 전환 가능성에 관한 실증 연구 — (구) 광고 기획자 · (구) 브랜드 마케팅팀 팀장 · (구)Product Manager"></picture></a></p>
 
 <table>
 <thead>
 <tr>
-<th width="280" align="left" nowrap="nowrap">1. 학습 · LEARNING</th>
-<th width="325" align="left" nowrap="nowrap">2. 개인 프로젝트 · EXPERIMENTS</th>
-<th width="295" align="left" nowrap="nowrap">3. 런칭 프로젝트 · PRODUCTS</th>
+<th width="280" align="left" nowrap="nowrap">LEARNING</th>
+<th width="325" align="left" nowrap="nowrap">EXPERIMENTS</th>
+<th width="295" align="left" nowrap="nowrap">PRODUCTS</th>
 </tr>
 </thead>
 <tbody>

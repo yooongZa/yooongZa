@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="336" height="144" viewBox="0 0 336 144" role="img" aria-labelledby="study career">
-  <title id="study">만 42세 비전공자 노용욱의 LLM 엔지니어 직무 전환 가능성에 관한 실증 연구</title>
+  <title id="study">비전공자 노용욱의 AI 개발자 전환 가능성에 관한 실증 연구</title>
   <desc id="career">(구) 광고 기획자 · (구) 브랜드 마케팅팀 팀장 · (구)Product Manager</desc>
   <style>
     text { font-family: "Times New Roman", Times, "AppleMyungjo", "Batang", "Noto Serif CJK KR", "NanumMyeongjo", serif; text-anchor: middle; fill: #e6edf3 }
@@ -7,8 +7,8 @@
     .career { fill: #b7c3d1; letter-spacing: -.08px }
     .switch { font-family: -apple-system, "Apple SD Gothic Neo", sans-serif; fill: #79c0ff; font-weight: 500 }
   </style>
-  <text x="168" y="25" font-size="16.3" class="title">만 42세 비전공자 노용욱의</text>
-  <text x="168" y="51" font-size="16.3" class="title" textLength="323" lengthAdjust="spacingAndGlyphs">LLM 엔지니어 직무 전환 가능성에 관한 실증 연구</text>
+  <text x="168" y="25" font-size="18.5" class="title">비전공자 노용욱의</text>
+  <text x="168" y="51" font-size="18.5" class="title">AI 개발자 전환 가능성에 관한 실증 연구</text>
   <text x="168" y="80" font-size="13.05" class="career">(구) 광고 기획자 · (구) 브랜드 마케팅팀 팀장</text>
   <text x="168" y="99" font-size="13.05" class="career">(구)Product Manager</text>
   <text x="168" y="130" font-size="12.8" class="switch">3단 보기 →</text>

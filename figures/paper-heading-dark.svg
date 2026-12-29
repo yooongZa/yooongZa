@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="842" height="152" viewBox="0 0 842 152" role="img" aria-labelledby="study career">
-  <title id="study">만 42세 비전공자 노용욱의 LLM 엔지니어 직무 전환 가능성에 관한 실증 연구</title>
+  <title id="study">비전공자 노용욱의 AI 개발자 전환 가능성에 관한 실증 연구</title>
   <desc id="career">(구) 광고 기획자 · (구) 브랜드 마케팅팀 팀장 · (구)Product Manager</desc>
   <style>
     text { font-family: "Times New Roman", Times, "AppleMyungjo", "Batang", "Noto Serif CJK KR", "NanumMyeongjo", serif; text-anchor: middle; fill: #e6edf3 }
     .title { font-weight: 700; letter-spacing: -.67px }
     .career { fill: #b7c3d1; letter-spacing: .12px }
   </style>
-  <text x="421" y="45" font-size="32.5" class="title">만 42세 비전공자 노용욱의</text>
-  <text x="421" y="88" font-size="32.5" class="title">LLM 엔지니어 직무 전환 가능성에 관한 실증 연구</text>
+  <text x="421" y="45" font-size="32.5" class="title">비전공자 노용욱의</text>
+  <text x="421" y="88" font-size="32.5" class="title">AI 개발자 전환 가능성에 관한 실증 연구</text>
   <text x="421" y="128" font-size="15.75" class="career">(구) 광고 기획자 · (구) 브랜드 마케팅팀 팀장 · (구)Product Manager</text>
 </svg>
