@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="842" height="81" viewBox="0 0 842 81" role="img" aria-labelledby="name work">
+<svg xmlns="http://www.w3.org/2000/svg" width="842" height="109" viewBox="0 0 842 109" role="img" aria-labelledby="name work">
   <title id="name">LLM 엔지니어(진) 노용욱의 AI 역량 포트폴리오</title>
   <desc id="work">前 광고 기획자 · 브랜드 마케터 · Product Manager</desc>
   <style>
     text { fill: #e2e6ea; font-family: "Times New Roman", Times, "AppleMyungjo", "Batang", "Noto Serif CJK KR", "NanumMyeongjo", serif; text-anchor: middle }
-    .title { font-weight: 700; letter-spacing: -.98px }
-    .caption { letter-spacing: -.22px }
+    .title { font-weight: 700; letter-spacing: -.65px }
+    .caption { fill: #b8c4d0; letter-spacing: .15px }
     .switch { font-family: -apple-system, "Apple SD Gothic Neo", sans-serif; fill: #6cb6ff; font-weight: 500 }
   </style>
-  <text x="421" y="34" font-size="32" class="title">LLM 엔지니어(진) 노용욱의 AI 역량 포트폴리오</text>
-  <text x="421" y="69" font-size="16" class="caption">前 광고 기획자 · 브랜드 마케터 · Product Manager</text>
+  <text x="421" y="45" font-size="32.5" class="title">LLM 엔지니어(진) 노용욱의 AI 역량 포트폴리오</text>
+  <text x="421" y="85" font-size="15.75" class="caption">前 광고 기획자 · 브랜드 마케터 · Product Manager</text>
 </svg>
