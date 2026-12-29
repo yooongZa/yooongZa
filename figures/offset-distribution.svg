@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="314" viewBox="0 0 370 314" role="img" aria-labelledby="t d">
+<title id="t">키프레임의 추출 시점 분포</title><desc id="d">목표 시점과 시간 차이가 0.1초 미만인 프레임은 14장입니다. 0.1초 간격으로 18장, 19장, 17장, 20장, 14장이 이어집니다. 총 102장 중 14장은 0.5초 이상 앞선 장면입니다.</desc>
+<style>text{font-family:Arial,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0.000" y="0.000" width="370.000" height="314.000" rx="0" fill="#ffffff"/>
+<text x="185" y="25" fill="#151a21" font-size="19.5" font-weight="700" text-anchor="middle">목표 시점과의 차이</text>
+<rect x="44.000" y="42.000" width="302.000" height="214.000" rx="0" fill="#f7f9fc"/>
+<line x1="44" y1="256" x2="346" y2="256" stroke="#dce4ef" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="35" y="260" fill="#465970" font-size="13.5" font-weight="400" text-anchor="end">0</text>
+<line x1="44" y1="210.25" x2="346" y2="210.25" stroke="#dce4ef" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="35" y="214.25" fill="#465970" font-size="13.5" font-weight="400" text-anchor="end">5</text>
+<line x1="44" y1="164.5" x2="346" y2="164.5" stroke="#dce4ef" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="35" y="168.5" fill="#465970" font-size="13.5" font-weight="400" text-anchor="end">10</text>
+<line x1="44" y1="118.75" x2="346" y2="118.75" stroke="#dce4ef" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="35" y="122.75" fill="#465970" font-size="13.5" font-weight="400" text-anchor="end">15</text>
+<line x1="44" y1="73" x2="346" y2="73" stroke="#dce4ef" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="35" y="77" fill="#465970" font-size="13.5" font-weight="400" text-anchor="end">20</text>
+<text x="40" y="53" fill="#465970" font-size="13" font-weight="500" text-anchor="end">장</text>
+<text x="45" y="276" fill="#465970" font-size="13" font-weight="400" text-anchor="middle">0.0</text>
+<rect x="46.000" y="127.900" width="48.000" height="128.100" rx="0" fill="#266acb"/>
+<text x="70" y="119.9" fill="#151a21" font-size="15" font-weight="700" text-anchor="middle">14</text>
+<text x="95" y="276" fill="#465970" font-size="13" font-weight="400" text-anchor="middle">0.1</text>
+<rect x="96.000" y="91.300" width="48.000" height="164.700" rx="0" fill="#266acb"/>
+<text x="120" y="83.3" fill="#151a21" font-size="15" font-weight="700" text-anchor="middle">18</text>
+<text x="145" y="276" fill="#465970" font-size="13" font-weight="400" text-anchor="middle">0.2</text>
+<rect x="146.000" y="82.150" width="48.000" height="173.850" rx="0" fill="#266acb"/>
+<text x="170" y="74.15" fill="#151a21" font-size="15" font-weight="700" text-anchor="middle">19</text>
+<text x="195" y="276" fill="#465970" font-size="13" font-weight="400" text-anchor="middle">0.3</text>
+<rect x="196.000" y="100.450" width="48.000" height="155.550" rx="0" fill="#266acb"/>
+<text x="220" y="92.45" fill="#151a21" font-size="15" font-weight="700" text-anchor="middle">17</text>
+<text x="245" y="276" fill="#465970" font-size="13" font-weight="400" text-anchor="middle">0.4</text>
+<rect x="246.000" y="73.000" width="48.000" height="183.000" rx="0" fill="#266acb"/>
+<text x="270" y="65" fill="#151a21" font-size="15" font-weight="700" text-anchor="middle">20</text>
+<text x="295" y="276" fill="#465970" font-size="13" font-weight="400" text-anchor="middle">0.5</text>
+<rect x="296.000" y="127.900" width="48.000" height="128.100" rx="0" fill="#bf4627"/>
+<text x="320" y="119.9" fill="#151a21" font-size="15" font-weight="700" text-anchor="middle">14</text>
+<text x="345" y="276" fill="#465970" font-size="13" font-weight="400" text-anchor="middle">0.6</text>
+<text x="194" y="303" fill="#465970" font-size="14" font-weight="500" text-anchor="middle">목표보다 앞선 시간 (초)</text>
+</svg>

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="338" height="278" viewBox="0 0 338 278" role="img" aria-labelledby="t d">
+<title id="t">원본의 층별 중요도 순위와 두 모델의 차이</title><desc id="d">두 모델이 공통으로 27개 층을 유지했습니다. 간격 제한으로 추가한 층의 중요도 순위는 33, 41, 47, 54, 62위입니다. 62위인 20층은 하위 10개 층 중 유일하게 남았습니다.</desc>
+<style>text{font-family:Arial,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0.000" y="0.000" width="338.000" height="278.000" rx="0" fill="#0d1117"/>
+<text x="169" y="21" fill="#f1f5f9" font-size="17" font-weight="700" text-anchor="middle">원본 64개 층의 중요도 순위</text>
+<circle cx="29" cy="43" r="4.5" fill="#69aeff"/>
+<text x="40" y="48" fill="#b9c8da" font-size="13.5" font-weight="500" text-anchor="start">공통 유지</text>
+<circle cx="177" cy="43" r="4.5" fill="#667a91"/>
+<text x="188" y="48" fill="#b9c8da" font-size="13.5" font-weight="500" text-anchor="start">공통 제거</text>
+<circle cx="29" cy="65" r="4.5" fill="#ff9e80"/>
+<text x="40" y="70" fill="#b9c8da" font-size="13.5" font-weight="500" text-anchor="start">중요도순만 유지</text>
+<circle cx="177" cy="65" r="4.5" fill="#3bd1a1"/>
+<text x="188" y="70" fill="#b9c8da" font-size="13.5" font-weight="500" text-anchor="start">간격 제한만 유지</text>
+<rect x="37.000" y="84.000" width="291.000" height="164.000" rx="0" fill="#161e29"/>
+<text x="32" y="95" fill="#b9c8da" font-size="12.5" font-weight="500" text-anchor="end">1위</text>
+<line x1="37" y1="91" x2="328" y2="91" stroke="#35465c" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="32" y="130.4" fill="#b9c8da" font-size="12.5" font-weight="500" text-anchor="end">16위</text>
+<line x1="37" y1="126.4" x2="328" y2="126.4" stroke="#35465c" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="32" y="168.16" fill="#b9c8da" font-size="12.5" font-weight="500" text-anchor="end">32위</text>
+<line x1="37" y1="164.16" x2="328" y2="164.16" stroke="#667a91" stroke-width="1.3"/>
+<text x="32" y="205.92" fill="#b9c8da" font-size="12.5" font-weight="500" text-anchor="end">48위</text>
+<line x1="37" y1="201.92" x2="328" y2="201.92" stroke="#35465c" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="32" y="243.68" fill="#b9c8da" font-size="12.5" font-weight="500" text-anchor="end">64위</text>
+<line x1="37" y1="239.68" x2="328" y2="239.68" stroke="#35465c" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="43" y1="84" x2="43" y2="247" stroke="#35465c" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="43" y="267" fill="#b9c8da" font-size="12.5" font-weight="500" text-anchor="middle">1층</text>
+<line x1="109.3" y1="84" x2="109.3" y2="247" stroke="#35465c" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="109.3" y="267" fill="#b9c8da" font-size="12.5" font-weight="500" text-anchor="middle">16층</text>
+<line x1="180.02" y1="84" x2="180.02" y2="247" stroke="#35465c" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="180.02" y="267" fill="#b9c8da" font-size="12.5" font-weight="500" text-anchor="middle">32층</text>
+<line x1="250.74" y1="84" x2="250.74" y2="247" stroke="#35465c" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="250.74" y="267" fill="#b9c8da" font-size="12.5" font-weight="500" text-anchor="middle">48층</text>
+<line x1="321.46" y1="84" x2="321.46" y2="247" stroke="#35465c" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="316.46" y="267" fill="#b9c8da" font-size="12.5" font-weight="500" text-anchor="middle">64층</text>
+<circle cx="43" cy="91" r="2.3" fill="#69aeff"/>
+<circle cx="47.42" cy="95.72" r="2.3" fill="#69aeff"/>
+<circle cx="51.84" cy="124.04" r="2.3" fill="#69aeff"/>
+<circle cx="56.26" cy="102.8" r="2.3" fill="#69aeff"/>
+<circle cx="60.68" cy="109.88" r="2.3" fill="#69aeff"/>
+<circle cx="65.1" cy="116.96" r="2.3" fill="#69aeff"/>
+<circle cx="69.52" cy="133.48" r="2.3" fill="#69aeff"/>
+<circle cx="73.94" cy="121.68" r="2.3" fill="#69aeff"/>
+<circle cx="78.36" cy="145.28" r="2.3" fill="#69aeff"/>
+<circle cx="82.78" cy="178.32" r="2.3" fill="#667a91"/>
+<circle cx="87.2" cy="204.28" r="2.3" fill="#667a91"/>
+<circle cx="91.62" cy="201.92" r="2.3" fill="#667a91"/>
+<circle cx="96.04" cy="213.72" r="2.3" fill="#667a91"/>
+<circle cx="100.46" cy="216.08" r="4.3" fill="#3bd1a1"/>
+<text x="96.46" y="206.08" fill="#3bd1a1" font-size="12.5" font-weight="700" text-anchor="middle">14</text>
+<circle cx="104.88" cy="223.16" r="2.3" fill="#667a91"/>
+<circle cx="109.3" cy="227.88" r="2.3" fill="#667a91"/>
+<circle cx="113.72" cy="232.6" r="2.3" fill="#667a91"/>
+<circle cx="118.14" cy="237.32" r="2.3" fill="#667a91"/>
+<circle cx="122.56" cy="239.68" r="2.3" fill="#667a91"/>
+<circle cx="126.98" cy="234.96" r="4.3" fill="#3bd1a1"/>
+<text x="126.98" y="223.96" fill="#3bd1a1" font-size="12.5" font-weight="700" text-anchor="middle">20</text>
+<circle cx="131.4" cy="230.24" r="2.3" fill="#667a91"/>
+<circle cx="135.82" cy="225.52" r="2.3" fill="#667a91"/>
+<circle cx="140.24" cy="220.8" r="2.3" fill="#667a91"/>
+<circle cx="144.66" cy="218.44" r="2.3" fill="#667a91"/>
+<circle cx="149.08" cy="206.64" r="2.3" fill="#667a91"/>
+<circle cx="153.5" cy="199.56" r="4.3" fill="#3bd1a1"/>
+<text x="158.5" y="219.56" fill="#3bd1a1" font-size="12.5" font-weight="700" text-anchor="middle">26</text>
+<circle cx="157.92" cy="190.12" r="2.3" fill="#667a91"/>
+<circle cx="162.34" cy="185.4" r="4.3" fill="#3bd1a1"/>
+<text x="156.34" y="175.4" fill="#3bd1a1" font-size="12.5" font-weight="700" text-anchor="middle">28</text>
+<circle cx="166.76" cy="194.84" r="2.3" fill="#667a91"/>
+<circle cx="171.18" cy="192.48" r="2.3" fill="#667a91"/>
+<circle cx="175.6" cy="209" r="2.3" fill="#667a91"/>
+<circle cx="180.02" cy="211.36" r="2.3" fill="#667a91"/>
+<circle cx="184.44" cy="171.24" r="2.3" fill="#667a91"/>
+<circle cx="188.86" cy="166.52" r="4.3" fill="#3bd1a1"/>
+<text x="188.86" y="154.52" fill="#3bd1a1" font-size="12.5" font-weight="700" text-anchor="middle">34</text>
+<circle cx="193.28" cy="197.2" r="2.3" fill="#667a91"/>
+<circle cx="197.7" cy="187.76" r="2.3" fill="#667a91"/>
+<circle cx="202.12" cy="173.6" r="2.3" fill="#667a91"/>
+<rect x="203.540" y="151.720" width="6.000" height="6.000" rx="0.6" fill="#ff9e80"/>
+<circle cx="210.96" cy="150" r="2.3" fill="#69aeff"/>
+<rect x="212.380" y="158.800" width="6.000" height="6.000" rx="0.6" fill="#ff9e80"/>
+<circle cx="219.8" cy="140.56" r="2.3" fill="#69aeff"/>
+<rect x="221.220" y="156.440" width="6.000" height="6.000" rx="0.6" fill="#ff9e80"/>
+<rect x="225.640" y="154.080" width="6.000" height="6.000" rx="0.6" fill="#ff9e80"/>
+<circle cx="233.06" cy="168.88" r="2.3" fill="#667a91"/>
+<circle cx="237.48" cy="152.36" r="2.3" fill="#69aeff"/>
+<rect x="238.900" y="161.160" width="6.000" height="6.000" rx="0.6" fill="#ff9e80"/>
+<circle cx="246.32" cy="183.04" r="2.3" fill="#667a91"/>
+<circle cx="250.74" cy="180.68" r="2.3" fill="#667a91"/>
+<circle cx="255.16" cy="175.96" r="2.3" fill="#667a91"/>
+<circle cx="259.58" cy="147.64" r="2.3" fill="#69aeff"/>
+<circle cx="264" cy="126.4" r="2.3" fill="#69aeff"/>
+<circle cx="268.42" cy="107.52" r="2.3" fill="#69aeff"/>
+<circle cx="272.84" cy="112.24" r="2.3" fill="#69aeff"/>
+<circle cx="277.26" cy="100.44" r="2.3" fill="#69aeff"/>
+<circle cx="281.68" cy="114.6" r="2.3" fill="#69aeff"/>
+<circle cx="286.1" cy="119.32" r="2.3" fill="#69aeff"/>
+<circle cx="290.52" cy="128.76" r="2.3" fill="#69aeff"/>
+<circle cx="294.94" cy="142.92" r="2.3" fill="#69aeff"/>
+<circle cx="299.36" cy="135.84" r="2.3" fill="#69aeff"/>
+<circle cx="303.78" cy="138.2" r="2.3" fill="#69aeff"/>
+<circle cx="308.2" cy="131.12" r="2.3" fill="#69aeff"/>
+<circle cx="312.62" cy="105.16" r="2.3" fill="#69aeff"/>
+<circle cx="317.04" cy="98.08" r="2.3" fill="#69aeff"/>
+<circle cx="321.46" cy="93.36" r="2.3" fill="#69aeff"/>
+</svg>

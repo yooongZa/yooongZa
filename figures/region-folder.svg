@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="222" viewBox="0 0 500 222" role="img" aria-labelledby="t d">
+<title id="t">지역명을 새로 맞힌 175편의 폴더 분류</title><desc id="d">지역명을 새로 맞힌 175편 중 폴더 구성은 126편에서 계속 일치했고 16편에서 새로 일치했습니다. 13편은 새로 틀렸고 20편은 두 조건 모두 틀렸습니다.</desc>
+<style>text{font-family:Arial,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0.000" y="0.000" width="500.000" height="222.000" rx="0" fill="#ffffff"/>
+<text x="250" y="23" fill="#151a21" font-size="18" font-weight="700" text-anchor="middle">지역명을 새로 맞힌 175편의 폴더 분류</text>
+<rect x="16.000" y="45.000" width="334.960" height="42.000" rx="0" fill="#266acb"/>
+<text x="183.48" y="72" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">126</text>
+<rect x="352.960" y="45.000" width="40.789" height="42.000" rx="0" fill="#008264"/>
+<text x="373.354" y="72" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">16</text>
+<rect x="395.749" y="45.000" width="32.766" height="42.000" rx="0" fill="#bf4627"/>
+<text x="412.131" y="72" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">13</text>
+<rect x="430.514" y="45.000" width="51.486" height="42.000" rx="0" fill="#92a3b7"/>
+<text x="456.257" y="72" fill="#0d1117" font-size="16" font-weight="700" text-anchor="middle">20</text>
+<rect x="20.000" y="104.000" width="14.000" height="14.000" rx="2" fill="#266acb"/>
+<text x="42" y="117" fill="#151a21" font-size="16" font-weight="600" text-anchor="start">일치 유지</text>
+<text x="42" y="140" fill="#465970" font-size="15" font-weight="400" text-anchor="start">126편  (72.0%)</text>
+<rect x="264.000" y="104.000" width="14.000" height="14.000" rx="2" fill="#008264"/>
+<text x="286" y="117" fill="#151a21" font-size="16" font-weight="600" text-anchor="start">새로 일치</text>
+<text x="286" y="140" fill="#465970" font-size="15" font-weight="400" text-anchor="start">16편  (9.1%)</text>
+<rect x="20.000" y="161.000" width="14.000" height="14.000" rx="2" fill="#bf4627"/>
+<text x="42" y="174" fill="#151a21" font-size="16" font-weight="600" text-anchor="start">새로 불일치</text>
+<text x="42" y="197" fill="#465970" font-size="15" font-weight="400" text-anchor="start">13편  (7.4%)</text>
+<rect x="264.000" y="161.000" width="14.000" height="14.000" rx="2" fill="#92a3b7"/>
+<text x="286" y="174" fill="#151a21" font-size="16" font-weight="600" text-anchor="start">두 번 모두 불일치</text>
+<text x="286" y="197" fill="#465970" font-size="15" font-weight="400" text-anchor="start">20편  (11.4%)</text>
+</svg>
